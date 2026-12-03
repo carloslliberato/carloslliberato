@@ -9,19 +9,14 @@
   <img src="https://img.shields.io/badge/C-6f42c1?style=for-the-badge&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/Java-6f42c1?style=for-the-badge&logo=java&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-6f42c1?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-6f42c1?style=for-the-badge&logo=javascript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-6f42c1?style=for-the-badge&logo=typescript&logoColor=white"/>
   
   <!-- Web & Frameworks -->
   <img src="https://img.shields.io/badge/HTML5-6f42c1?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-6f42c1?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-6f42c1?style=for-the-badge&logo=react&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React%20Native-6f42c1?style=for-the-badge&logo=react&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-6f42c1?style=for-the-badge&logo=node.js&logoColor=white"/>
   
   <!-- Banco & Ferramentas -->
   <img src="https://img.shields.io/badge/MySQL-6f42c1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-6f42c1?style=for-the-badge&logo=firebase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-6f42c1?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-6f42c1?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-6f42c1?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Figma-6f42c1?style=for-the-badge&logo=figma&logoColor=white"/>
